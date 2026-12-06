@@ -5,6 +5,6 @@ public class ControlMenu : MonoBehaviour
 {
     public void Jugar()
     {
-        SceneManager.LoadScene("NivelUno");
+        SceneManager.LoadScene("Nivel1");
     }
 }
